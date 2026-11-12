@@ -31,7 +31,7 @@ const advantages = [
 function BrandMark({ inverse = false }: { inverse?: boolean }) {
   return <a href="#home" className={`brand ${inverse ? 'brand-inverse' : ''}`} aria-label="Pazhani Murugan Auto Finance home">
     <span className="brand-emblem"><span></span><span className="emblem-line"/><span>வேல்</span></span>
-    <span className="brand-copy"><strong>Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta">ஸ்ரீ பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
+    <span className="brand-copy"><strong>Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta"> பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
   </a>
 }
 
