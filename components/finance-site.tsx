@@ -5,7 +5,7 @@ import { useState, type FormEvent } from 'react'
 import { ArrowDown, ArrowRight, Bike, CarFront, Check, ChevronRight, CircleHelp, Menu, MessageCircle, Phone, ShieldCheck, Sparkles, Truck, UserRound, Wallet, X, MapPin, Send } from 'lucide-react'
 
 const whatsappNumber = '919344584041'
-const defaultMessage = 'Hello Sri Pazhani Murugan Auto Finance, I am interested in vehicle finance. Please share more details.'
+const defaultMessage = 'Hello  Palani Murugan Auto Finance, I am interested in vehicle finance. Please share more details.'
 const waLink = (message = defaultMessage) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -29,9 +29,9 @@ const advantages = [
 ]
 
 function BrandMark({ inverse = false }: { inverse?: boolean }) {
-  return <a href="#home" className={`brand ${inverse ? 'brand-inverse' : ''}`} aria-label="Sri Pazhani Murugan Auto Finance home">
+  return <a href="#home" className={`brand ${inverse ? 'brand-inverse' : ''}`} aria-label="Pazhani Murugan Auto Finance home">
     <span className="brand-emblem"><span>ஸ்ரீ</span><span className="emblem-line"/><span>வேல்</span></span>
-    <span className="brand-copy"><strong>Sri Pazhani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta">ஸ்ரீ பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
+    <span className="brand-copy"><strong>Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta">ஸ்ரீ பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
   </a>
 }
 
@@ -62,7 +62,7 @@ function Hero() {
 
 function Services() {
   return <section className="section services-section" id="services"><div className="wrap"><SectionHeading eyebrow="HOW WE CAN HELP" title="Our finance services" description="Practical assistance for your next vehicle journey. Start a conversation and tell us what you are looking for."/>
-    <div className="services-grid">{services.map((service, i) => {const Icon = service.icon; return <article className="service-card" key={service.title}><div className="service-card-top"><span className="service-icon"><Icon size={22}/></span><span className="service-number">0{i + 1}</span></div><h3>{service.title}</h3><p>{service.detail}</p><a href={waLink(`Hello Sri Pazhani Murugan Auto Finance, I am interested in ${service.title.toLowerCase()}. Please share more details.`)} target="_blank" rel="noreferrer" className="text-link">Enquire now <ArrowRight size={15}/></a></article>})}</div>
+    <div className="services-grid">{services.map((service, i) => {const Icon = service.icon; return <article className="service-card" key={service.title}><div className="service-card-top"><span className="service-icon"><Icon size={22}/></span><span className="service-number">0{i + 1}</span></div><h3>{service.title}</h3><p>{service.detail}</p><a href={waLink(`Hello  Pazhani Murugan Auto Finance, I am interested in ${service.title.toLowerCase()}. Please share more details.`)} target="_blank" rel="noreferrer" className="text-link">Enquire now <ArrowRight size={15}/></a></article>})}</div>
     <p className="service-disclaimer">Finance options, terms and eligibility may vary. Please contact us to discuss your requirements.</p>
   </div></section>
 }
