@@ -56,7 +56,7 @@ function Hero() {
       <div className="hero-actions"><a className="button button-gold" href="tel:+916379570401"><Phone size={17}/> Call Now</a><a className="button button-outline-light" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={18}/> Enquire on WhatsApp</a></div>
       <div className="hero-note"><ShieldCheck size={17}/><span>Personal guidance. Clear conversations. Local care.</span></div>
     </div>
-    <div className="hero-art"><div className="art-frame"><div className="art-halo"/><Image src="/murugan-finance-hero.png" alt="A reverent illustration of Lord Murugan with a golden vel" fill priority sizes="(max-width: 760px) 90vw, 48vw" className="murugan-image"/><div className="art-caption"><span className="caption-mark">வெற்றி வேல்</span><span>Rooted in trust. Here for your journey.</span></div></div><div className="art-side-label">PALANI · TAMIL NADU</div></div>
+    <div className="hero-art"><div className="art-frame"><div className="art-halo"/><Image src="/murugan-finance-hero.png" alt="A reverent illustration of Lord Murugan with a golden vel" fill priority sizes="(max-width: 760px) 90vw, 48vw" className="murugan-image"/><div className="art-caption"><span className="caption-mark">வெற்றி வேல்</span><span>Rooted in trust. Here for your journey.</span></div></div><div className="art-side-label">THALAYUTHU, PALANI · TAMIL NADU</div></div>
   </div><a className="scroll-cue" href="#services" aria-label="Scroll to services"><ArrowDown size={16}/></a></section>
 }
 
@@ -112,5 +112,5 @@ function Footer() {
 }
 
 export default function FinanceSite() {
-  return <><Header/><main><Hero/><div className="trust-strip"><div className="wrap trust-strip-inner"><span><Check size={15}/> Personal customer assistance</span><i/><span><Check size={15}/> Based in Palani, Tamil Nadu</span><i/><span><Check size={15}/> Speak directly with our team</span></div></div><Services/><About/><WhyUs/><Contact/></main><Footer/><a className="floating-whatsapp" href={waLink()} target="_blank" rel="noreferrer" aria-label="Enquire on WhatsApp"><MessageCircle size={25}/><span>Chat with us</span></a></>
+  return <><Header/><main><Hero/><div className="trust-strip"><div className="wrap trust-strip-inner"><span><Check size={15}/> Personal customer assistance</span><i/><span><Check size={15}/> Based in THALAYUTHU, Palani, Tamil Nadu</span><i/><span><Check size={15}/> Speak directly with our team</span></div></div><Services/><About/><WhyUs/><Contact/></main><Footer/><a className="floating-whatsapp" href={waLink()} target="_blank" rel="noreferrer" aria-label="Enquire on WhatsApp"><MessageCircle size={25}/><span>Chat with us</span></a></>
 }
