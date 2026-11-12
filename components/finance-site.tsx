@@ -42,7 +42,7 @@ function Header() {
     <nav className="desktop-nav" aria-label="Main navigation">{navLinks.map(link => <a key={link.href} href={link.href}>{link.label}</a>)}</nav>
     <a className="button button-gold header-call" href="tel:+916379570401"><Phone size={16}/> Call Now</a>
     <button className="menu-toggle" type="button" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>{open ? <X/> : <Menu/>}</button>
-  </div>{open && <nav className="mobile-nav" aria-label="Mobile navigation">{navLinks.map(link => <a onClick={() => setOpen(false)} key={link.href} href={link.href}>{link.label}<ChevronRight size={16}/></a>)}<a className="mobile-call" href="tel:+916379570401"><Phone size={16}/> Call Bhuwanesh</a></nav>}</header>
+  </div>{open && <nav className="mobile-nav" aria-label="Mobile navigation">{navLinks.map(link => <a onClick={() => setOpen(false)} key={link.href} href={link.href}>{link.label}<ChevronRight size={16}/></a>)}<a className="mobile-call" href="tel:+916379570401"><Phone size={16}/> Call Bhuvanesh</a></nav>}</header>
 }
 
 function SectionHeading({ eyebrow, title, description, light = false }: { eyebrow: string; title: string; description?: string; light?: boolean }) {
@@ -69,7 +69,7 @@ function Services() {
 
 function About() {
   return <section className="section about-section" id="about"><div className="wrap about-grid"><div className="about-visual"><div className="about-image-wrap"><Image src="/murugan-finance-hero.png" alt="Lord Murugan, a symbol of strength and guidance" fill sizes="(max-width: 760px) 90vw, 40vw" className="about-image"/><div className="about-seal"><span lang="ta">நம்பிக்கை</span><span className="seal-dot">✦</span><span>PALANI · TAMIL NADU</span></div></div><div className="about-side-note">A trusted local presence<br/>for your next journey</div></div>
-    <div className="about-copy"><span className="eyebrow">A NAME YOU CAN SPEAK TO</span><h2>Finance guidance,<br/><em>with a personal touch.</em></h2><p>Sri Pazhani Murugan Auto Finance is dedicated to helping customers explore vehicle finance options with personalized assistance and customer-focused service. We believe in building lasting relationships through trust, transparency and reliability.</p><p>Based in MG Valasu, near Thazhaiyuthu in Palani, we are proud to serve our community with a straightforward, human approach to vehicle finance enquiries.</p><div className="about-person"><div className="person-icon"><UserRound size={20}/></div><div><strong>Speak with Bhuwanesh</strong><span>Your local point of contact</span></div><a href="tel:+916379570401" aria-label="Call Bhuwanesh"><ArrowRight size={18}/></a></div></div>
+    <div className="about-copy"><span className="eyebrow">A NAME YOU CAN SPEAK TO</span><h2>Finance guidance,<br/><em>with a personal touch.</em></h2><p>Sri Pazhani Murugan Auto Finance is dedicated to helping customers explore vehicle finance options with personalized assistance and customer-focused service. We believe in building lasting relationships through trust, transparency and reliability.</p><p>Based in MG Valasu, near Thazhaiyuthu in Palani, we are proud to serve our community with a straightforward, human approach to vehicle finance enquiries.</p><div className="about-person"><div className="person-icon"><UserRound size={20}/></div><div><strong>Speak with Bhuvanesh</strong><span>Your local point of contact</span></div><a href="tel:+916379570401" aria-label="Call Bhuvanesh"><ArrowRight size={18}/></a></div></div>
   </div></section>
 }
 
