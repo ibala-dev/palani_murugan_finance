@@ -4,7 +4,7 @@ import Image from 'next/image'
 import { useState, type FormEvent } from 'react'
 import { ArrowDown, ArrowRight, Bike, CarFront, Check, ChevronRight, CircleHelp, Menu, MessageCircle, Phone, ShieldCheck, Sparkles, Truck, UserRound, Wallet, X, MapPin, Send } from 'lucide-react'
 
-const whatsappNumber = '919344584041'
+const whatsappNumber = '919344580401'
 const defaultMessage = 'Hello  Palani Murugan Auto Finance, I am interested in vehicle finance. Please share more details.'
 const waLink = (message = defaultMessage) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
 const navLinks = [
