@@ -31,7 +31,7 @@ const advantages = [
 function BrandMark({ inverse = false }: { inverse?: boolean }) {
   return <a href="#home" className={`brand ${inverse ? 'brand-inverse' : ''}`} aria-label="Pazhani Murugan Auto Finance home">
     <span className="brand-emblem"><span></span><span className="emblem-line"/><span>வேல்</span></span>
-    <span className="brand-copy"><strong>Sri Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta"> பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
+    <span className="brand-copy"><strong>Sri Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta"> ஸ்ரீ  பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
   </a>
 }
 
@@ -51,7 +51,7 @@ function SectionHeading({ eyebrow, title, description, light = false }: { eyebro
 
 function Hero() {
   return <section className="hero" id="home"><div className="hero-pattern" aria-hidden="true"/><div className="wrap hero-grid">
-    <div className="hero-copy"><div className="hero-kicker"><span/> A LOCAL FINANCE PARTNER IN THALAYUTHU</div><p className="hero-tamil" lang="ta"> பழனி முருகன் ஆட்டோ பைனான்ஸ்</p><h1>Your trusted partner<br/>for <em>vehicle finance.</em></h1><p className="hero-description">Making your vehicle ownership journey easier with personalized finance assistance and reliable customer support.</p>
+    <div className="hero-copy"><div className="hero-kicker"><span/> A LOCAL FINANCE PARTNER IN THALAYUTHU</div><p className="hero-tamil" lang="ta">ஸ்ரீ  பழனி முருகன் ஆட்டோ பைனான்ஸ்</p><h1>Your trusted partner<br/>for <em>vehicle finance.</em></h1><p className="hero-description">Making your vehicle ownership journey easier with personalized finance assistance and reliable customer support.</p>
       <div className="hero-tagline"><span lang="ta">நம்பிக்கை – நாணயம் – உயர்வு</span><i/></div>
       <div className="hero-actions"><a className="button button-gold" href="tel:+916379570401"><Phone size={17}/> Call Now</a><a className="button button-outline-light" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={18}/> Enquire on WhatsApp</a></div>
       <div className="hero-note"><ShieldCheck size={17}/><span>Personal guidance. Clear conversations. Local care.</span></div>
