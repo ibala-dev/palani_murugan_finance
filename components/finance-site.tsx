@@ -5,7 +5,7 @@ import { useState, type FormEvent } from 'react'
 import { ArrowDown, ArrowRight, Bike, CarFront, Check, ChevronRight, CircleHelp, Menu, MessageCircle, Phone, ShieldCheck, Sparkles, Truck, UserRound, Wallet, X, MapPin, Send } from 'lucide-react'
 
 const whatsappNumber = '919344580401'
-const defaultMessage = 'Hello  Palani Murugan Auto Finance, I am interested in vehicle finance. Please share more details.'
+const defaultMessage = 'Hello  Sri Palani Murugan Auto Finance, I am interested in vehicle finance. Please share more details.'
 const waLink = (message = defaultMessage) => `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -31,7 +31,7 @@ const advantages = [
 function BrandMark({ inverse = false }: { inverse?: boolean }) {
   return <a href="#home" className={`brand ${inverse ? 'brand-inverse' : ''}`} aria-label="Pazhani Murugan Auto Finance home">
     <span className="brand-emblem"><span></span><span className="emblem-line"/><span>வேல்</span></span>
-    <span className="brand-copy"><strong>Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta"> பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
+    <span className="brand-copy"><strong>Sri Palani Murugan<br className="brand-break"/> Auto Finance</strong><span lang="ta"> பழனி முருகன் ஆட்டோ பைனான்ஸ்</span></span>
   </a>
 }
 
@@ -56,7 +56,14 @@ function Hero() {
       <div className="hero-actions"><a className="button button-gold" href="tel:+916379570401"><Phone size={17}/> Call Now</a><a className="button button-outline-light" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={18}/> Enquire on WhatsApp</a></div>
       <div className="hero-note"><ShieldCheck size={17}/><span>Personal guidance. Clear conversations. Local care.</span></div>
     </div>
-    <div className="hero-art"><div className="art-frame"><div className="art-halo"/><Image src="/murugan-finance-hero.png" alt="A reverent illustration of Lord Murugan with a golden vel" fill priority sizes="(max-width: 760px) 90vw, 48vw" className="murugan-image"/><div className="art-caption"><span className="caption-mark">வெற்றி வேல்</span><span>Rooted in trust. Here for your journey.</span></div></div><div className="art-side-label">THALAYUTHU, PALANI · TAMIL NADU</div></div>
+    <div className="hero-art"><div className="art-frame"><Image
+  src="/murugan-finance-hero.png"
+  alt="A reverent illustration of Lord Murugan with a golden vel"
+  fill
+  priority
+  sizes="(max-width: 760px) 90vw, 48vw"
+  className="murugan-image"
+/><div className="art-caption"><span className="caption-mark">வெற்றி வேல்</span><span>Rooted in trust. Here for your journey.</span></div></div><div className="art-side-label">THALAYUTHU, PALANI · TAMIL NADU</div></div>
   </div><a className="scroll-cue" href="#services" aria-label="Scroll to services"><ArrowDown size={16}/></a></section>
 }
 
@@ -103,12 +110,12 @@ function ContactForm() {
 
 function Contact() {
   const mapQuery = encodeURIComponent('MG Valasu, Thazhaiyuthu, Palani, Tamil Nadu, India')
-  return <section className="section contact-section" id="contact"><div className="wrap"><SectionHeading eyebrow="LET'S TALK" title="Your next journey starts here." description="Reach out to discuss your vehicle finance enquiry. We would be glad to help."/><div className="contact-grid"><div className="contact-details"><div className="contact-intro"><span className="contact-avatar"><UserRound size={21}/></span><div><span>YOUR LOCAL CONTACT</span><h3>Bhuvanesh</h3></div></div><div className="contact-methods"><div className="contact-method"><span className="method-icon"><Phone size={18}/></span><div><span>CALL US</span><a href="tel:+916379570401">+91 63795 70401</a><a href="tel:+919344584041">+91 93445 80401</a></div></div><div className="contact-method"><span className="method-icon"><MapPin size={18}/></span><div><span>VISIT US</span><p>MG Valasu, Thazhaiyuthu,<br/>Palani, Tamil Nadu, India.</p><a className="map-link" href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`} target="_blank" rel="noreferrer">Open in Google Maps <ArrowRight size={14}/></a></div></div><a className="button button-whatsapp" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={18}/> Chat with us on WhatsApp</a></div>
+  return <section className="section contact-section" id="contact"><div className="wrap"><SectionHeading eyebrow="LET'S TALK" title="Your next journey starts here." description="Reach out to discuss your vehicle finance enquiry. We would be glad to help."/><div className="contact-grid"><div className="contact-details"><div className="contact-intro"><span className="contact-avatar"><UserRound size={21}/></span><div><span>YOUR LOCAL CONTACT</span><h3>Bhuvanesh</h3></div></div><div className="contact-methods"><div className="contact-method"><span className="method-icon"><Phone size={18}/></span><div><span>CALL US</span><a href="tel:+916379570401">+91 63795 70401</a><a href="tel:+919344580401">+91 93445 80401</a></div></div><div className="contact-method"><span className="method-icon"><MapPin size={18}/></span><div><span>VISIT US</span><p>MG Valasu, Thazhaiyuthu,<br/>Palani, Tamil Nadu, India.</p><a className="map-link" href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`} target="_blank" rel="noreferrer">Open in Google Maps <ArrowRight size={14}/></a></div></div><a className="button button-whatsapp" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={18}/> Chat with us on WhatsApp</a></div>
       <div className="map-card"><iframe title="Map showing MG Valasu, Thazhaiyuthu, Palani" src={`https://maps.google.com/maps?q=${mapQuery}&output=embed`} loading="lazy" referrerPolicy="no-referrer-when-downgrade"/><a href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`} target="_blank" rel="noreferrer"><MapPin size={15}/> MG Valasu, Palani <ArrowRight size={14}/></a></div></div><ContactForm/></div></div></section>
 }
 
 function Footer() {
-  return <footer className="site-footer"><div className="wrap"><div className="footer-main"><div className="footer-brand-col"><BrandMark inverse/><p>Personalized vehicle finance assistance, rooted in trust and local care.</p><span className="footer-tagline" lang="ta">நம்பிக்கை – நாணயம் – உயர்வு</span></div><div className="footer-col"><h3>Explore</h3>{navLinks.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</div><div className="footer-col"><h3>Our services</h3>{services.slice(0, 4).map(item => <a href="#services" key={item.title}>{item.title}</a>)}</div><div className="footer-col footer-contact"><h3>Get in touch</h3><a href="tel:+916379570401">+91 63795 70401</a><a href="tel:+919344584041">+91 93445 80401</a><span>MG Valasu, Thazhaiyuthu,<br/>Palani, Tamil Nadu, India.</span><a className="footer-wa" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={16}/> WhatsApp us</a></div></div><div className="footer-bottom"><span>© 2026 Sri Pazhani Murugan Auto Finance. All Rights Reserved.</span><a href="#home">Back to top ↑</a></div></div></footer>
+  return <footer className="site-footer"><div className="wrap"><div className="footer-main"><div className="footer-brand-col"><BrandMark inverse/><p>Personalized vehicle finance assistance, rooted in trust and local care.</p><span className="footer-tagline" lang="ta">நம்பிக்கை – நாணயம் – உயர்வு</span></div><div className="footer-col"><h3>Explore</h3>{navLinks.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</div><div className="footer-col"><h3>Our services</h3>{services.slice(0, 4).map(item => <a href="#services" key={item.title}>{item.title}</a>)}</div><div className="footer-col footer-contact"><h3>Get in touch</h3><a href="tel:+916379570401">+91 63795 70401</a><a href="tel:+919344580401">+91 93445 80401</a><span>MG Valasu, Thazhaiyuthu,<br/>Palani, Tamil Nadu, India.</span><a className="footer-wa" href={waLink()} target="_blank" rel="noreferrer"><MessageCircle size={16}/> WhatsApp us</a></div></div><div className="footer-bottom"><span>© 2026 Sri Pazhani Murugan Auto Finance. All Rights Reserved.</span><a href="#home">Back to top ↑</a></div></div></footer>
 }
 
 export default function FinanceSite() {
